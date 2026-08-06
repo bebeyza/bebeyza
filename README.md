@@ -16,11 +16,3 @@ Hi, I'm Beyza. I'm a Fullstack Developer and recent Computer Engineering grad pa
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>&nbsp;
 </p>
 
-## GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=bebeyza&show_icons=true&count_private=true&theme=dark" alt="GitHub İstatistikleri" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bebeyza&layout=compact&theme=dark" alt="En Çok Kullanılan Diller" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bebeyza&theme=dark" alt="GitHub Streak" />
-
